@@ -15549,9 +15549,9 @@
 !
 ! Title: CHN: anti-AD
 ! Description: List for blocking ads in the Chinese region. Aims at privacy protection.
-! Version: 1.0.18.52
+! Version: 1.0.18.53
 ! Homepage: https://anti-ad.net/
-! Last modified: 2026-12-05T01:11:57.973Z
+! Last modified: 2026-12-08T06:19:37.400Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -15599,7 +15599,7 @@
 ! Title: Host 10007
 ! Homepage: https://github.com/lingeringsound/10007_auto
 ! ZH_Homepage: https://www.gitlink.org.cn/keytoolazy/10007_auto
-! Last modified: 2026-12-08 11:23:21
+! Last modified: 2026-12-09 00:53:57
 ! 规则数量: 12906
 
 ! 爱奇艺腾讯视频网页版广告，删除了客户端没广告，网页就打不开。
@@ -16288,9 +16288,9 @@
 !
 ! Title: Malicious URL Blocklist (URLHaus)
 ! Description: Blocklist of malicious websites based on the Database dump of Abuse.ch URLhaus
-! Version: 1.0.30.74
+! Version: 1.0.30.75
 ! Homepage: https://urlhaus.abuse.ch/
-! Last modified: 2026-12-08T01:13:26.299Z
+! Last modified: 2026-12-08T13:12:07.089Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -16314,8 +16314,8 @@
 ! 订阅线路1官方文件直链（部分国内网络可能无法访问）：https://raw.githubusercontent.com/Thelongdarkorg/ad-rules-merged/main/merged.txt
 ! 订阅线路2国内连接稳（可达性更好）：https://ghproxy.net/https://raw.githubusercontent.com/Thelongdarkorg/ad-rules-merged/main/merged.txt
 ! Expires: 12 hours
-! Generated: 2026-12-07 19:45:18 UTC+8
-! Total rules: 32524
+! Generated: 2026-12-08 21:25:16 UTC+8
+! Total rules: 32539
 ! ============================================================
 ! ---------- 拦截规则 (blocking) ----------
 .xyz/$domain=pan.huang1111.cn
@@ -17683,7 +17683,7 @@ mxdm9.com,ntdm9.com,mxdm6.com,ntdm6.com##[style$='background-size: 400px 127px !
 
 
 ! Title: DD-AD
-! Last Modified: 2026-12-08T05:10:25.171933916+08:00
+! Last Modified: 2026-12-08T17:00:37.609960541+08:00
 ! Homepage: https://github.com/afwfv/DD-AD
 ||_ad_content^
 ||banner468x60^
@@ -17697,6 +17697,7 @@ mxdm9.com,ntdm9.com,mxdm6.com,ntdm6.com##[style$='background-size: 400px 127px !
 ||-468x60-^
 ||-468x60^
 ||-468x80^
+||-480x60-^
 ||-480x60^
 ||-500x100^
 ||-600x70^
@@ -17707,6 +17708,7 @@ mxdm9.com,ntdm9.com,mxdm6.com,ntdm6.com##[style$='background-size: 400px 127px !
 ||-728x90-^
 ||-728x90^
 ||-728x90_^
+||_120x240^
 ||_120x600^
 ||_120x600_^
 ||_160-600^
@@ -17738,11 +17740,13 @@ mxdm9.com,ntdm9.com,mxdm6.com,ntdm6.com##[style$='background-size: 400px 127px !
 ||_720x90^
 ||_720x90_^
 ||_728-90^
+||_728-90_^
 ||_728_90^
 ||_728_90_^
 ||_728x90-^
 ||_728x90^
 ||_728x90_^
+||_760x100^
 ||_800x100^
 ||_dasiqq315^
 ||_popads^
@@ -18783,14 +18787,14 @@ mxdm9.com,ntdm9.com,mxdm6.com,ntdm6.com##[style$='background-size: 400px 127px !
 ##A[href*='com:'] > IMG[src],A[href*='cc:'] > IMG[src]
 ##div#h2_player_prevideo > A[href][target='_blank']
 ##body#reader-m-fix IMG[src*='.gif'][style='width:100%;height:100%']
-! Checksum: MTc5NjY1NjYxOQo=
+! Checksum: MTc5Njc0ODUxOQo=
 ! Title: trli's Ad Filter for Pro for AdguardHome
 ! Description: HOSTS Project
-! Version: 20261207-7
-! TimeUpdated: 2026-12-07T23:16:59+08:00
+! Version: 20261209-0
+! TimeUpdated: 2026-12-09T00:48:39+08:00
 ! Expires: 24 hours (update frequency)
 ! Homepage: https://github.com/Potterli20/file/releases/tag/ad-hosts-pro
-! Total: 10910367
+! Total: 10860395
 |0x1b532a.map^
 |120-600.gif^
 |120x500.gif^
