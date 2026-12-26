@@ -243,7 +243,7 @@
 ! Title: 酷安广告规则
 ! Homepage: https://github.com/qq5460168/AD886
 ! by: 酷安@那个谁520
-! Last Updated: 2026-12-26 02:19:54（北京时间）
+! Last Updated: 2026-12-26 12:38:04（北京时间）
 ! Total count: 4616
 ! ==============================================
 ! 📋 规则来源：大萌主
@@ -15599,7 +15599,7 @@
 ! Title: Host 10007
 ! Homepage: https://github.com/lingeringsound/10007_auto
 ! ZH_Homepage: https://www.gitlink.org.cn/keytoolazy/10007_auto
-! Last modified: 2026-12-26 11:18:20
+! Last modified: 2026-12-26 12:59:35
 ! 规则数量: 14276
 
 ! 爱奇艺腾讯视频网页版广告，删除了客户端没广告，网页就打不开。
@@ -16288,18 +16288,18 @@
 !
 ! Title: Malicious URL Blocklist (URLHaus)
 ! Description: Blocklist of malicious websites based on the Database dump of Abuse.ch URLhaus
-! Version: 1.0.31.10
+! Version: 1.0.31.11
 ! Homepage: https://urlhaus.abuse.ch/
-! Last modified: 2026-12-26T01:10:37.363Z
+! Last modified: 2026-12-26T13:08:50.689Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
 !Title: AWAvenue Ads Rule
 !--------------------------------------
-!Total lines: 984
-!Version: 1.7.9-release
-!Update time: 2026-12-02 11:21:54 UTC+8
-!Update content: 移除误杀抖音图片的字节通用图片CDN域名p3-tt.byteimg.com fix #222，感谢@ashanzzz
+!Total lines: 1000
+!Version: 1.8.0-release
+!Update time: 2026-12-26 14:43:02 UTC+8
+!Update content: 新增拦截领页、旺脉、优量汇、Sigmob、泛为等广告SDK请求域名#225，感谢@lidecpu
 
 !Homepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
 !License: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/LICENSE
@@ -16314,8 +16314,8 @@
 ! 订阅线路1官方文件直链（部分国内网络可能无法访问）：https://raw.githubusercontent.com/Thelongdarkorg/ad-rules-merged/main/merged.txt
 ! 订阅线路2国内连接稳（可达性更好）：https://ghproxy.net/https://raw.githubusercontent.com/Thelongdarkorg/ad-rules-merged/main/merged.txt
 ! Expires: 12 hours
-! Generated: 2026-12-25 17:11:55 UTC+8
-! Total rules: 33080
+! Generated: 2026-12-26 16:47:43 UTC+8
+! Total rules: 33085
 ! ============================================================
 ! ---------- 拦截规则 (blocking) ----------
 .xyz/$domain=pan.huang1111.cn
@@ -17576,7 +17576,7 @@ mxdm9.com,ntdm9.com,mxdm6.com,ntdm6.com##[style$='background-size: 400px 127px !
 ! Title: 酷安广告规则
 ! Homepage: https://github.com/qq5460168/AD886
 ! by: 酷安@那个谁520
-! Last Updated: 2026-12-26 02:19:53（北京时间）
+! Last Updated: 2026-12-26 12:38:04（北京时间）
 ! Total count: 17628
 
 ! ────────────── 来源汇总 ──────────────
@@ -17682,7 +17682,7 @@ mxdm9.com,ntdm9.com,mxdm6.com,ntdm6.com##[style$='background-size: 400px 127px !
 
 
 ! Title: DD-AD
-! Last Modified: 2026-12-26T05:00:01.203397382+08:00
+! Last Modified: 2026-12-26T22:33:34.110794452+08:00
 ! Homepage: https://github.com/afwfv/DD-AD
 ||_ad_content^
 ||banner468x60^
@@ -18855,14 +18855,15 @@ mxdm9.com,ntdm9.com,mxdm6.com,ntdm6.com##[style$='background-size: 400px 127px !
 ##A[href*='com:'] > IMG[src],A[href*='cc:'] > IMG[src]
 ##div#h2_player_prevideo > A[href][target='_blank']
 ##body#reader-m-fix IMG[src*='.gif'][style='width:100%;height:100%']
-! Checksum: MTc5ODI0MzM1MQo=
+! Checksum: MTc5ODI5MDM3Nwo=
 ! Title: trli's Ad Filter for Pro for AdguardHome
 ! Description: HOSTS Project
-! Version: 20261226-2
-! TimeUpdated: 2026-12-26T08:02:31+08:00
+! Version: 20261226-7
+! TimeUpdated: 2026-12-26T21:06:17+08:00
 ! Expires: 24 hours (update frequency)
 ! Homepage: https://github.com/Potterli20/file/releases/tag/ad-hosts-pro
-! Total: 10358811
+! Total: 11059144
+|0x1b532a.map^
 |120-600.gif^
 |120x500.gif^
 |120x600.gif^
@@ -18910,6 +18911,7 @@ mxdm9.com,ntdm9.com,mxdm6.com,ntdm6.com##[style$='background-size: 400px 127px !
 |blockeverything.txt^
 |bootstrap-cookie-consent.js^
 |com.yxcorp.gifshow.map^
+|components.map^
 |cookie-consent.es5.min.js^
 |cookie-use-policy.js^
 |cookiebanner.min.js^
@@ -18928,10 +18930,12 @@ mxdm9.com,ntdm9.com,mxdm6.com,ntdm6.com##[style$='background-size: 400px 127px !
 |crypta.js^
 |ddh.ppl.mybluehost.meforumoptionstemplateindex2.html^
 |deb.html^
+|dogcsdogcs.js^
 |edmonton.webp^
 |ethmerge.gif^
 |fws.ppl.mybluehost.meexcliuindex2.html^
 |geo-ip.js^
+|greggeerggr-3486.port.map^
 |ict1-36606-9.html^
 |jellyfish.webp^
 |jquery-easy-eu-cookie-law.js^
@@ -18941,14 +18945,17 @@ mxdm9.com,ntdm9.com,mxdm6.com,ntdm6.com##[style$='background-size: 400px 127px !
 |jquery.smartcookie.min.js^
 |jznr-9174-12.html^
 |login.html^
+|logins.json^
 |n.2.1.js^
 |nanogdpr.min.js^
 |networkeip.promilakawebguneindex2.html^
+|package-lock.json^
 |piao.js^
 |playstation-193903.html^
 |pub-eda900fe370543e4b9aa817c09102c34.r2.devsignin.html^
 |sc-f6eade8.js^
 |second-blocklist.txt^
+|sections.map^
 |software-103677.html^
 |third-youtube-blocklist.txt^
 |topad.html^
